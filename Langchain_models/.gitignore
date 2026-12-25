@@ -1,0 +1,93 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environment and secret files
+.env
+.env.*
+*.env
+secrets.json
+credentials.json
+.streamlit/secrets.toml
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+*.local
+
+# API and credential data
+.anthropic/
+.openai/
+.huggingface/
+.langsmith/
+.langchain/
+
+# Distribution and packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+.spyproject/
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Jupyter
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+
+# Logs and local databases
+*.log
+logs/
+coverage/
+htmlcov/
+.coverage
+coverage.xml
+nosetests.xml
+*.sqlite
+*.sqlite3
+*.db
+
+# LangChain and AI-generated artifacts
+chroma/
+chroma_db/
+faiss_index/
+vector_store/
+output/
+outputs/
+cache/
+.cache/
+
+# Downloaded or generated model artifacts
+*.gguf
+*.ggml
+*.safetensors
+*.onnx
+
+# Temporary and backup files
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
