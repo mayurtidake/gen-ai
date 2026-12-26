@@ -1,0 +1,26 @@
+#Langchain Core
+langchain          # Main framework for building LLM-powered applications using chains, agents, and tools.
+langchain-core     # Provides the fundamental abstractions, interfaces, messages, prompts, and runnable components used by LangChain.
+
+# OpenAI Integration
+langchain-openai   # Connects LangChain applications with OpenAI models such as GPT using chat models and embeddings.
+openai             # Official OpenAI Python SDK used to communicate with OpenAI APIs.
+
+#Anthropic
+langchain-anthropic # Connects LangChain applications with Anthropic's Claude models.
+
+# Google Gemini (PaLM) Integration
+langchain-google-genai # Integrates Google Gemini models with LangChain for chat, text generation, and embeddings.
+google-generativeai    # Older Google Gemini/Generative AI Python SDK used to access Google's generative AI models.
+
+# Hugging Face Integration
+langchain-huggingface # Connects Hugging Face models and pipelines with LangChain applications.
+transformers          # Provides pretrained transformer models such as BERT, GPT-style models, and other NLP models.
+huggingface-hub       # Allows you to download, upload, and manage models and datasets hosted on Hugging Face Hub.
+
+# Environment Variable Management
+python-dotenv # Loads environment variables from a .env file, allowing you to manage API keys and configuration securely.
+
+# Machine Learning Utilities
+numpy          # Provides numerical computing capabilities such as arrays, matrices, and mathematical operations.
+scikit-learn   # Provides machine learning algorithms and utilities for preprocessing, clustering, classification, and evaluation.
